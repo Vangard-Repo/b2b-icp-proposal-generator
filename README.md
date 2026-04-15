@@ -2,8 +2,6 @@
 
 ![alt text](https://raw.githubusercontent.com/Vangard-Repo/b2b-icp-proposal-generator/main/b2b-icp-generator-agent.PNG)
 
-(Nota: Reemplaza "URL_DE_TU_CAPTURA_DE_PANTALLA.png" con la imagen de tu flujo en n8n)
-
 🚀 Sobre este Proyecto
 Este repositorio contiene la arquitectura de un Agente Consultor de Negocios Automatizado. Diseñado originalmente como un sistema de Onboarding para estudiantes de automatización, pero perfectamente escalable como un Lead Magnet B2B de ultra-alta conversión.
 El sistema toma datos no estructurados de un usuario (sus habilidades blandas/duras, historial laboral, aversiones y herramientas que domina) y utiliza Inteligencia Artificial para diseñar un modelo de negocio de automatización personalizado, identificando su Perfil de Cliente Ideal (ICP) y redactando su estrategia de outreach en frío (Cold Email/DM).
