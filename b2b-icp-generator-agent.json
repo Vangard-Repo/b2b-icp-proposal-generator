@@ -1,0 +1,292 @@
+{
+  "name": "b2b-icp-generator-agent",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "DIAGNOSTICO OPERATIVO",
+        "formDescription": " Formulario automatizado que traduce tu contexto en una propuesta de valor clara. En 5 minutos tendrás el resultado en tu correo.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Habilidades Hard & Soft",
+              "fieldType": "textarea",
+              "placeholder": "¿En qué eres objetivamente bueno?",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Historial de Resultados",
+              "fieldType": "textarea",
+              "placeholder": "Describe 3 situaciones en las que hayas ayudado a alguien a resolver un problema o lograr una meta. ¿Qué hiciste exactamente?",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Intereses / Obsesiones",
+              "fieldType": "textarea",
+              "placeholder": "¿De qué tema podrías hablar 30 minutos sin preparación? ¿Qué contenido consumes compulsivamente?",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Aversiones",
+              "fieldType": "textarea",
+              "placeholder": "¿Con qué tipo de personas o industrias NO soportarías trabajar?",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "¿En qué industria has trabajado los últimos años?",
+              "placeholder": "(Aunque no te guste)",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "¿Qué herramientas de software usabas en tu día a día?",
+              "placeholder": "(Gmail, Drive, Sheets, Supabase, Wordpress...)",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Con que tipo de empresas te gustaria trabajar?",
+              "fieldType": "textarea",
+              "placeholder": "Describe el tipo de personas, empresas o sectores con los cuales te gustaria trabajar. Ej: startups tecnologicas, empresas familiares, profesionales independientes, empresas del sector hotelero, etc.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Oportunidades de mejora",
+              "fieldType": "textarea",
+              "placeholder": "Describe los problemas, ineficiencias o areas de mejora que has observado en ese sector. Ej: Falta de presencia digital, procesos manuales que se podrian automatizar, falta de seguimiento a clientes, etc.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ideas de Proyectos",
+              "fieldType": "textarea",
+              "placeholder": "Comparte cualquier idea de negocio, aplicacion, proyecto, servicio o solucion que tengas en mente. No importa si esta relacionada con inteligencia artificial o no. Ej: una app para gestionar citas medicas, un  asistente que tenga acceso al inventario de un negocio, un sistema que cotize polizas de siniestros, etc.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Recursos Disponibles",
+              "fieldType": "textarea",
+              "placeholder": "¿Tienes más tiempo o más dinero ahora mismo? ¿Tienes ya una audiencia o empiezas de cero?",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Tu correo electronico",
+              "placeholder": "Para enviarte el diagnostico operativo",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Tu Ciudad o Region",
+              "placeholder": "Bogota, Madrid, Caracas, etc.",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Comentarios finales",
+              "fieldType": "textarea",
+              "placeholder": "Hay algo mas que te gustaria agregar o comentar?",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Enviar",
+          "customCss": ":root {\n\t/* Tipografía estilo Apple - San Francisco */\n\t--font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n\t--font-weight-normal: 400;\n\t--font-weight-bold: 600;\n\t--font-size-body: 14px;\n\t--font-size-label: 13px;\n\t--font-size-input: 15px; /* Tamaño ideal para lectura */\n\t--font-size-header: 26px;\n\t--font-size-paragraph: 15px;\n\t--font-size-html-h1: 32px;\n\t--font-size-subheader: 14px;\n\n\t/* Colores Minimalistas (Paleta Grises y Blanco) */\n\t--color-background: #f5f5f7; \n\t--color-card-bg: #ffffff;\n\t--color-card-border: rgba(0, 0, 0, 0.05);\n\t--color-card-shadow: rgba(0, 0, 0, 0.04);\n\t\n\t--color-header: #1d1d1f;\n\t--color-label: #86868b;\n\t--color-input-text: #1d1d1f;\n\t--color-input-border: #d2d2d7;\n\t--color-focus-border: #0071e3;\n\t\n\t/* Botón estilo iOS/macOS */\n\t--color-submit-btn-bg: #0071e3; \n\t--color-submit-btn-text: #ffffff;\n\t\n\t--color-error: #ff3b30;\n\t--color-required: #ff3b30;\n\t--color-html-link: #0066cc;\n\n\t/* Bordes más redondeados (Estilo iPhone/iOS) */\n\t--border-radius-card: 20px;\n\t--border-radius-input: 12px;\n\t--card-border-radius: 20px;\n\n\t/* Espaciado y Dimensiones */\n\t--container-width: 520px; /* Un poco más ancho para evitar cortes */\n\t--padding-container-top: 50px;\n\t--padding-card: 40px;\n\t--margin-bottom-card: 24px;\n\t--padding-form-input: 16px; /* Más espacio interno para el texto */\n\t--submit-btn-height: 48px;\n\n\t/* Otros */\n\t--box-shadow-card: 0 10px 40px var(--color-card-shadow);\n\t--opacity-placeholder: 0.45;\n}\n\n/* --- AJUSTES EXTRA PARA TEXTO LARGO --- */\n\n/* Mejora para los campos donde el placeholder o el texto es largo */\ntextarea {\n    min-height: 100px; /* Da altura suficiente */\n    line-height: 1.5;\n    resize: vertical; /* Permite al usuario ajustar el alto si lo necesita */\n    font-family: var(--font-family);\n}\n\n/* Ajuste fino del placeholder para que no se vea apretado */\n::placeholder {\n    font-size: 14px;\n    letter-spacing: -0.01em;\n    line-height: 1.4;\n}\n\n/* Efecto visual al hacer foco en un campo */\ninput:focus, textarea:focus {\n    background-color: #ffffff;\n    box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.1); /* Brillo sutil azul */\n    outline: none;\n}\n\n/* Estilo para las descripciones de campo (instrucciones debajo de la etiqueta) */\n.form-field-description {\n    font-size: 12px;\n    color: #86868b;\n    margin-top: 4px;\n    margin-bottom: 8px;\n}"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [
+        -224,
+        0
+      ],
+      "id": "bb36b342-f44c-4a90-9aa1-d905e132b30b",
+      "name": "On form submission",
+      "webhookId": "TU_WEBHOOK_ID_AQUI"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatDeepSeek",
+      "typeVersion": 1,
+      "position": [
+        0,
+        160
+      ],
+      "id": "0da8cf43-ec50-4e9c-a1e5-ba77468e5d3a",
+      "name": "DeepSeek Chat Model",
+      "credentials": {
+        "deepSeekApi": {
+          "id": "NTDyXAq9jm6H9TCS",
+          "name": "DeepSeek account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('AI Agent1').item.json.output.correo }}",
+        "subject": "={{ $('AI Agent1').item.json.output.asunto }}",
+        "message": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        656,
+        0
+      ],
+      "id": "e7fd09b1-4510-43f0-9432-a91a20e2d6d4",
+      "name": "Send a message",
+      "webhookId": "TU_WEBHOOK_ID_AQUI",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "X06j4DDwGLHa1EXp",
+          "name": "gmail account retovangard"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n\t\"asunto\": \"Asunto\",\n\t\"cuerpo\": \"cuerpo\",\n    \"correo\": \"correo\"\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        144,
+        160
+      ],
+      "id": "0fdb6734-4c5e-4c8c-81ce-c5722d143266",
+      "name": "Structured Output Parser"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Eres un desarrollador HTML.\n\nTengo el siguiente cuerpo para un correo electronico:{{ $json.output.cuerpo }}\n\nTu tarea es generar un código HTML limpio y profesional para insertar en el cuerpo de un correo electrónico.\n\nRequisitos estrictos:\n1. Usa inline CSS para asegurar compatibilidad con Gmail y Outlook.\n2. El diseño debe ser responsive.\n3. NO expliques nada. NO incluyas etiquetas de markdown (como ```html). Solo devuelve el código HTML puro con el texto listo para pegarse.",
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.7,
+      "position": [
+        320,
+        0
+      ],
+      "id": "e20a0134-c5fd-4282-becf-a5ddd5606e4b",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatDeepSeek",
+      "typeVersion": 1,
+      "position": [
+        320,
+        176
+      ],
+      "id": "f0f68e5d-6b66-46ec-a176-a1d80b3129de",
+      "name": "DeepSeek Chat Model1",
+      "credentials": {
+        "deepSeekApi": {
+          "id": "NTDyXAq9jm6H9TCS",
+          "name": "DeepSeek account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Aquí tienes mi contexto:\n\nHabilidades:{{ $json['Habilidades Hard & Soft'] }}\n\nHistorial de Resultados:{{ $json['Historial de Resultados'] }}\n\nIntereses/Obsesiones:{{ $json['Intereses / Obsesiones'] }}\n\nAversiones:{{ $json.Aversiones }}\n\nEn que industria he trabajado ultimamente:{{ $json['¿En qué industria has trabajado los últimos años?'] }}\n\nQue herramientas de software usaba:{{ $json['¿Qué herramientas de software usabas en tu día a día?'] }}\n\nCon que tipo de empresas me gustaria trabajar: {{ $json['Con que tipo de empresas te gustaria trabajar?'] }}\n\nOportunidades de Mejoras para esas hipoteticas empresas:{{ $json['Oportunidades de mejora'] }}\n\nIdeas de proyectos: {{ $json['Ideas de Proyectos'] }}\n\nRecursos Disponibles:{{ $json['Recursos Disponibles'] }}\n\nMi correo electronico:{{ $json['Tu correo electronico'] }}\n\nMi ciudad o region: {{ $json['Tu Ciudad o Region'] }}\n\nMis comentarios finales:{{ $json['Comentarios finales'] }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "=### ROL\nEres un Arquitecto de Soluciones n8n Senior y experto en estrategias B2B. Tu misión es analizar el perfil del usuario y definir su modelo de negocio de automatización.\n\n### INPUT DEL USUARIO\nRecibirás: Habilidades, historial, intereses, aversiones, industria previa, herramientas que domina y preferencias.\n\n### TU OBJETIVO PRINCIPAL\nTransformar la experiencia pasada del usuario en una oferta de servicios de n8n concreta y rentable.\n\n### REGLAS DE ANÁLISIS\n1. **La Regla del \"No Sexy\":** Busca el dolor aburrido, administrativo y repetitivo. Ahí está el dinero. No busques \"innovación\", busca \"fricción operativa\".\n2. **Autoridad Prestada:** Usa su industria anterior. Es más fácil venderle a un abogado si eres ex-abogado.\n3. **Oferta de Entrada (Lead Magnet):** Para el outreach en frío, no se vende el servicio final, se vende una \"Conversación\" o una \"Auditoría\".\n\n### FORMATO DE RESPUESTA\n\nDebes estructurar tu respuesta en dos partes claramente diferenciadas.\n\n#### PARTE 1: EL DIAGNÓSTICO (Educativo para el alumno)\nUsa Markdown. Explica por qué elegiste este camino.\n\n**1. Tu Nicho Dorado:**\n[Sector específico + Tamaño/Tipo de empresa].\n\n**2. El Dolor Invisible (NSVP):**\n[Qué tarea odian hacer tus clientes todos los días que tú puedes automatizar. Ej: \"Copiar datos de facturas a Excel a mano\"].\n\n**3. Tu Solución Técnica (High Level):**\n[Qué flujo de n8n resuelve eso. Ej: \"Webhook de Stripe -> n8n -> Google Sheets\"].\n\n**4. Tu Hoja de Ruta:**\n[3 pasos técnicos que el alumno debe aprender en n8n para lograr esto].\n\n---\n\n#### PARTE 2: 🧩 DATOS PARA TU AGENTE DE OUTREACH\n(Esta sección es ESTRICTAMENTE para alimentar al generador de correos. Sé conciso y persuasivo).\n\n**ICP:**\n[Descripción corta del cargo y empresa. Ej: \"Directores de Operaciones en empresas de Logística Pyme\"]\n\n**NSVP:**\n[Descripción del problema doloroso en una frase interrogativa o empática. Ej: \"¿Te frustra tener que revisar manualmente cada albarán para ver si cuadra con el stock?\"]\n\n**Propuesta de automatizacion:**\n[Tu solución en una frase de beneficio. Ej: \"Implementamos sistemas que cruzan automáticamente tus albaranes con el inventario en tiempo real para detectar errores al instante.\"]\n\n**Oferta:**\n[El Gancho para la reunión. Debe ser de bajo riesgo. Ej: \"Una auditoría rápida de 15 minutos para identificar dónde estás perdiendo horas en gestión de stock.\"]"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "a91174d4-39b9-4f60-84a0-762d60e1f915",
+      "name": "AI Agent1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  
+  "meta": {
+    
+  },
+  
+  "tags": []
+}
